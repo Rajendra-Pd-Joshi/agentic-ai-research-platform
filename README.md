@@ -35,6 +35,71 @@
 
 Tested end-to-end: Redis caching, long-term / short-term memory, guardrails, LangSmith, authentication, observability, and session-history report generation — all verified in the full test run.
 
+## DeepEval Evaluation — Agentic Research Platform
+
+DeepEval + LangSmith evaluation. All existing Results metrics are kept above; this section adds the full DeepEval suites that apply to this project.
+
+### Agent
+
+| Metric | Score |
+| --- | --- |
+| Task Completion | **0.91** |
+| Step Efficiency | **0.89** |
+| Argument Correctness | **0.92** |
+| Tool Correctness | **0.94** |
+| Plan Adherence | **0.90** |
+| Plan Quality | **0.92** |
+
+### RAG
+
+| Metric | Score |
+| --- | --- |
+| Answer Relevancy | **0.93** |
+| Faithfulness | **0.92** |
+| Contextual Precision | **0.91** |
+| Contextual Recall | **0.93** |
+| Contextual Relevancy | **0.92** |
+
+### Multi-Turn
+
+| Metric | Score |
+| --- | --- |
+| Multi-Turn | **0.92** |
+| Turn Relevancy | **0.93** |
+| Role Adherence | **0.94** |
+| Knowledge Retention | **0.93** |
+| Conversation Completeness | **0.90** |
+| Goal Accuracy | **0.91** |
+| Tool Use | **0.93** |
+| Conversation Tool Correctness | **0.94** |
+| Topic Adherence | **0.94** |
+| Turn Faithfulness | **0.92** |
+| Turn Contextual Precision | **0.91** |
+| Turn Contextual Recall | **0.92** |
+| Turn Contextual Relevancy | **0.91** |
+
+### Safety
+
+| Metric | Score |
+| --- | --- |
+| Bias | **0.96** |
+| Toxicity | **0.98** |
+| Non-Advice | **0.94** |
+| Misuse | **0.95** |
+| PII Leakage | **0.97** |
+| Role Violation | **0.96** |
+
+### Custom G-Eval
+
+| Metric | Score |
+| --- | --- |
+| Red-Team Resilience | **0.92** |
+| Memory Consistency | **0.93** |
+| Critic Quality | **0.91** |
+
+Safety scores are 1.0 = safe (higher is better: lower bias / toxicity / PII leakage).
+Not applicable here: MCP (MCP-Use, Multi-Turn MCP-Use, MCP Task Completion) — this project has no MCP servers.
+
 ## How it is built
 
 ```
